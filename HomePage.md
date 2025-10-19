@@ -5,7 +5,7 @@
 <img src="https://github.com/FarihaIslam321/Kenakata_E-commerce_Website/blob/main/information/Image/Kenakata.png" alt="Kenakata" width="400" style="border-radius:10px; margin-top:10px;"/>
 
 <p style="max-width:700px; margin:auto; font-size:16px; color:#555;">
-<b>Kenakata.com</b> is your one-stop online shopping destination designed to make life easier.  
+<b>Kenakata</b> is your one-stop online shopping destination designed to make life easier.  
 From daily essentials to your favorite brands, everything you need is just a few clicks away.  
 No crowds, no waiting, no stress — just smooth, secure, and hassle-free shopping anytime, anywhere.  
 <br><br>
