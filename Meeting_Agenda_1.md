@@ -36,14 +36,14 @@
 </section>
 
 <!-- Picture  -->
-<img src="https://raw.githubusercontent.com/FarihaIslam321/Kenakata_E-commerce_Website/main/Meeting_agenda1.1.png" 
-     alt="Meeting_agenda1.1" 
-     width="900" 
-     style="border-radius:10px; margin-top:10px;"/>
+<img src="https://raw.githubusercontent.com/FarihaIslam321/Kenakata_E-commerce_Website/main/information/Image/Meeting_agenda1.1.png"
+     alt="Meeting_agenda1.1"
+     width="900"
+     style="border-radius:10px; margin-top:10px;" />
 <!-- Picture -->
-<img src="https://raw.githubusercontent.com/FarihaIslam321/Kenakata_E-commerce_Website/main/Meeting_Agenda1.2.png" 
-     alt="Meeting_agenda1.2" 
-     width="900" 
-     style="border-radius:10px; margin-top:10px;"/>
+<img src="https://raw.githubusercontent.com/FarihaIslam321/Kenakata_E-commerce_Website/main/information/Image/Meeting_Agenda1.2.png"
+     alt="Meeting_agenda1.2"
+     width="900"
+     style="border-radius:10px; margin-top:10px;" />
 </body>
 </html>
