@@ -1,7 +1,5 @@
 # **Welcome to the Kenakata- An E-commerce Website!**
-<p align="center">
-  <img src="https://github.com/FarihaIslam321/Kenakata_E-commerce_Website/blob/main/Image/Kenakata.png" alt="Kenakata">
-</p>
+![Kenakata](https://github.com/FarihaIslam321/Kenakata_E-commerce_Website/blob/main/Image/Kenakata.png)
 ## **Group Number: 3**
 ECE Department, North South University (NSU)
 ## **Team Members: **
