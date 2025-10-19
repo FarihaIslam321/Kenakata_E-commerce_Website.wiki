@@ -1,6 +1,6 @@
 # **Welcome to  Kenakata— where everyday shopping feels effortless!!**
 ![Kenakata](https://github.com/FarihaIslam321/Kenakata_E-commerce_Website/blob/main/Image/Kenakata.png)
-**Kenakata.com is your one-stop online shopping destination designed to make life easier. From daily essentials to your favorite brands, everything you need is just a few clicks away. No crowds, no waiting, no stress — just smooth, secure, and hassle-free shopping anytime, anywhere. Shop smart and live easy with Kenakata.com**
+##**Kenakata.com is your one-stop online shopping destination designed to make life easier. From daily essentials to your favorite brands, everything you need is just a few clicks away. No crowds, no waiting, no stress — just smooth, secure, and hassle-free shopping anytime, anywhere. Shop smart and live easy with Kenakata.com**
 ## **Group Number: 3**
 ECE Department, North South University (NSU)
 ## Team Members: 
