@@ -14,7 +14,7 @@ No crowds, no waiting, no stress — just smooth, secure, and hassle-free shoppi
 
 <hr style="width:60%; margin:25px auto;">
 
-<h2>📘 <b>Group Number: 3</b></h2>
+<h2>📕 <b>Group Number: 3</b></h2>
 <p style="font-size:15px; color:gray;">ECE Department, North South University (NSU)</p>
 
 <h2>👥 <b>Team Members:</b></h2>
