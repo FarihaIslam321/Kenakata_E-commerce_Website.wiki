@@ -11,6 +11,6 @@ Maintained with ❤️ by [Team Byte Buddies](https://github.com/YourUsername)
 
 ---
 
-<sub>Last updated: {{ site.time | date: '%B %d, %Y' }}</sub>
+
 
 </div>
