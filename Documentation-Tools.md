@@ -22,7 +22,7 @@ Sphinx is a powerful Python documentation generator that converts reStructuredTe
 - Highly customizable with extensions and themes (like ReadTheDocs).  
 
 **Detailed Documentation:**  
-[View Full Sphinx Documentation Guide](./information/sphinx-documentation.md)
+[View Full Sphinx Documentation Guide](https://github.com/FarihaIslam321/Kenakata_E-commerce_Website/blob/main/information/Documentation%20Tools.pdf)
 
 ---
 
@@ -42,7 +42,7 @@ MkDocs is a lightweight static site generator for project documentation using Ma
 - Ideal for quick and visually clean documentation.  
 
 **Detailed Documentation:**  
-[View Full MkDocs Documentation Guide](./information/mkdocs-documentation.md)
+[View Full MkDocs Documentation Guide](https://github.com/FarihaIslam321/Kenakata_E-commerce_Website/blob/main/information/Documentation%20Tools.pdf)
 
 ---
 
