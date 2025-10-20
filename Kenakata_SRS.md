@@ -44,7 +44,7 @@
 <h3>⚙️ Technical Overview</h3>
 <ul>
   <li><strong>Frontend:</strong> HTML, CSS, JavaScript</li>
-  <li><strong>Backend:</strong> PHP / MySQL</li>
+  <li><strong>Backend:</strong> Django, Python, sqllite</li>
   <li><strong>Database Compatibility:</strong> MySQL 8.0, PostgreSQL 13, MongoDB 4.4</li>
   <li><strong>Security:</strong> TLS encryption, SSL, user authentication, and data protection</li>
   <li><strong>Supported OS:</strong> Windows, macOS, Linux, Android, iOS</li>
