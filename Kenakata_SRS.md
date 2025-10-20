@@ -80,3 +80,9 @@
   <li><strong>Document Version:</strong> 1.0</li>
   <li><strong>Date:</strong> October 20, 2025</li>
 </ul>
+
+<hr>
+
+<h3>🔗 Detailed SRS Document</h3>
+<p>For the complete Software Requirements Specification (SRS) file, visit the link below:</p>
+<p><a href="https://github.com/FarihaIslam321/Kenakata_E-commerce_Website/blob/main/information/Kenakata_SRS.pdf" target="_blank"><strong>📄 View Full SRS Document on GitHub</strong></a></p>
