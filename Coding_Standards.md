@@ -16,14 +16,13 @@
 • For Boolean variables, the variable names should start with is, has, or can to indicate status.</p>
 
 <p><strong>Examples:</strong></p>
-<pre style="background:#f6f8fa; padding:12px; border-radius:6px;">
-<code>
+
+```python
 product_price = 1500
 user_email = "customer@123.com"
 is_order_confirmed = True
 has_discount = False
-</code>
-</pre>
+```
 
 <hr>
 
@@ -33,13 +32,12 @@ has_discount = False
 • Constants should usually be defined at the top of the module.</p>
 
 <p><strong>Examples:</strong></p>
-<pre style="background:#f6f8fa; padding:12px; border-radius:6px;">
-<code>
+
+```python
 MAX_CART_ITEMS = 20
 FREE_SHIPPING_THRESHOLD = 2000
 DEFAULT_CURRENCY = "BDT"
-</code>
-</pre>
+```
 
 <hr>
 
@@ -48,13 +46,12 @@ DEFAULT_CURRENCY = "BDT"
 • Function names should be descriptive and usually start with a verb.</p>
 
 <p><strong>Examples:</strong></p>
-<pre style="background:#f6f8fa; padding:12px; border-radius:6px;">
-<code>
+
+```python
 def calculate_total_price(cart_items):
     """Calculate the total price of all items in the cart."""
     return sum(item.price for item in cart_items)
-</code>
-</pre>
+```
 
 <hr>
 
@@ -63,16 +60,14 @@ def calculate_total_price(cart_items):
 • Use underscores only when necessary for readability.</p>
 
 <p><strong>Examples:</strong></p>
-<pre style="background:#f6f8fa; padding:12px; border-radius:6px;">
-<code>
-text
+
+```text
 orders
 payments
 user_profiles
 product_catalog
 shopping_cart
-</code>
-</pre>
+```
 
 <hr>
 
@@ -81,8 +76,8 @@ shopping_cart
 • Class names should represent entities or objects in the system.</p>
 
 <p><strong>Examples:</strong></p>
-<pre style="background:#f6f8fa; padding:12px; border-radius:6px;">
-<code>
+
+```python
 class Product:
     def __init__(self, name, price, stock):
         self.name = name
@@ -94,8 +89,7 @@ class ShoppingCart:
     def __init__(self, user):
         self.user = user
         self.items = []
-</code>
-</pre>
+```
 
 <hr>
 
@@ -104,8 +98,8 @@ class ShoppingCart:
 • Use meaningful names that describe the type of error.</p>
 
 <p><strong>Examples:</strong></p>
-<pre style="background:#f6f8fa; padding:12px; border-radius:6px;">
-<code>
+
+```python
 class PaymentError(Exception):
     """Raised when a payment fails."""
     pass
@@ -114,8 +108,7 @@ class PaymentError(Exception):
 class OutOfStockError(Exception):
     """Raised when a product is not available."""
     pass
-</code>
-</pre>
+```
 
 <hr>
 
@@ -125,14 +118,13 @@ class OutOfStockError(Exception):
 • Use blank lines between sections or functions to make the code look clean.</p>
 
 <p><strong>Example:</strong></p>
-<pre style="background:#f6f8fa; padding:12px; border-radius:6px;">
-<code>
+
+```python
 if is_order_confirmed and has_payment_completed:
     process_shipment(order_id)
 else:
     notify_admin("Order processing issue detected.")
-</code>
-</pre>
+```
 
 <hr>
 
@@ -144,15 +136,14 @@ else:
 • Write unit tests for all major features like login, checkout, and order processing.</p>
 
 <p><strong>Example:</strong></p>
-<pre style="background:#f6f8fa; padding:12px; border-radius:6px;">
-<code>
+
+```python
 try:
     number = int(input("Enter a number: "))
     print("You entered:", number)
 except ValueError:
     print("That's not a valid number!")
-</code>
-</pre>
+```
 
 </body>
 </html>
