@@ -1,4 +1,4 @@
-# 🚀 This document provides a concise overview of all the major features and pages implemented in the 
+# 🚀 This document provides a concise overview of all the major features
 
 
 ## 1. Account
