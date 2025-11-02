@@ -7,6 +7,9 @@
 
   <h1>📍 Date and Location</h1>
   <p><strong>19 October, 2025</strong> on Discord</p>
+ 
+ <h3>🕘 Start Time: 9:00 PM</h3>
+  <h3>🕓 End Time: 9:45 PM</h3>
 
   <h2>👥 Attendees</h2>
   <ul>
@@ -15,9 +18,8 @@
     <li>Nawsin Hossain Barta (NHB)</li>
   </ul>
 
-  <h3>🕘 Start Time: 9:00 PM</h3>
-  <h3>🕓 End Time: 9:45 PM</h3>
-  <p class="note-taker">Note Taker: Nawsin Hossain Barta (NHB)</p>
+ 
+  <h2>Note-Taker: Nawsin Hossain Barta (NHB)</h2>
 
   <h1>✅ Decisions</h1>
   <ul>
@@ -35,25 +37,21 @@
     <tr>
       <td>Research on coding standards</td>
       <td> NHB ,FI </td>
-      <td>20/10/2025</td>
+      <td>20-10-2025</td>
     </tr>
     <tr>
       <td>Research on documentation tools</td>
-      <td> RS, FI ,NHB </td>
-      <td>20/10/2025</td>
+      <td> NHB,FI,RS </td>
+      <td>20-10-2025</td>
     </tr>
   </table>
 
   <!-- Pictures -->
 <h2>📸 Meeting Minutes Snapshots</h2>
-  <img src="https://raw.githubusercontent.com/FarihaIslam321/Kenakata_E-commerce_Website/main/information/Image/Meeting_Minutes_1.1.png"
-       alt="Meeting_Minutes_1.1"
-       width="900"
-       style="border-radius:10px; margin-top:20px;" />
-
-  <img src="https://raw.githubusercontent.com/FarihaIslam321/Kenakata_E-commerce_Website/main/information/Image/Meeting_Minutes_1.2.png"
-       alt="Meeting_Minutes_1.2"
-       width="900"
-       style="border-radius:10px; margin-top:10px;" />
+ 
+  <<img src="https://github.com/FarihaIslam321/Kenakata_E-commerce_Website/blob/main/information/Image/Meeting_minutes_01.png" 
+     alt="Meeting Minutes 01 PNG Preview" 
+     width="900" 
+     style="border-radius:10px; margin-top:10px;" />
 </body>
 </html>
