@@ -9,7 +9,14 @@
 <p>19 October , 2025 at  9:00 pm on  Discord</p>
 
 <section>
-  <h2>📢 Information Updates/Reminders</h2>
+  <h2>📢 Meeting Called By</h2>
+  <ul>
+    <li>Nawsin Hossain Barta (NHB) </li>
+  </ul>
+</section>
+
+<section>
+  <h2>📖 Information Updates/Reminders</h2>
   <ul>
     <li> The next 6-8 weeks, We are going to work on a project.</li>
     <li>Everyone should be able to use git, github wiki’s, Trello & Discord.</li>
@@ -34,13 +41,8 @@
 
 <!-- Picture  -->
 <h2>📸 Meeting Snapshots</h2>
-<img src="https://raw.githubusercontent.com/FarihaIslam321/Kenakata_E-commerce_Website/main/information/Image/Meeting_agenda1.1.png"
+<img src="https://github.com/FarihaIslam321/Kenakata_E-commerce_Website/blob/main/information/Image/Meeting_agenda_01.png"
      alt="Meeting_agenda1.1"
-     width="900"
-     style="border-radius:10px; margin-top:10px;" />
-<!-- Picture -->
-<img src="https://raw.githubusercontent.com/FarihaIslam321/Kenakata_E-commerce_Website/main/information/Image/Meeting_Agenda1.2.png"
-     alt="Meeting_agenda1.2"
      width="900"
      style="border-radius:10px; margin-top:10px;" />
 
