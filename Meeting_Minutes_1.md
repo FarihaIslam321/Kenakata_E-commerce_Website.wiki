@@ -49,7 +49,7 @@
   <!-- Pictures -->
 <h2>📸 Meeting Minutes Snapshots</h2>
  
-  <<img src="https://github.com/FarihaIslam321/Kenakata_E-commerce_Website/blob/main/information/Image/Meeting_minutes_01.png" 
+  <<img src= "https://github.com/FarihaIslam321/Kenakata_E-commerce_Website/blob/main/information/Image/Meeting_minutes_01.png" 
      alt="Meeting Minutes 01 PNG Preview" 
      width="900" 
      style="border-radius:10px; margin-top:10px;" />
