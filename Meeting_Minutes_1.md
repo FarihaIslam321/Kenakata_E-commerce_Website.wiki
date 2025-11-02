@@ -6,12 +6,12 @@
 <body>
 
   <h1>📍 Date and Location</h1>
-  <p><strong>19 October, 2025</strong> on Discord</p>
+  <p><strong> 19 October, 2025</strong> on Discord</p>
  
  <h3>🕘 Start Time: 9:00 PM</h3>
   <h3>🕓 End Time: 9:45 PM</h3>
 
-  <h2>👥 Attendees</h2>
+  <h2>👥 In Attendance</h2>
   <ul>
     <li>Rishat Bin Sultan (RS)</li>
     <li>Fariha Islam (FI)</li>
