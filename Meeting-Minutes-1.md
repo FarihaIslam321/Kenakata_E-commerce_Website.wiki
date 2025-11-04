@@ -4,22 +4,25 @@
   
 </head>
 <body>
+# <h1>📝 Meeting Minutes 1  — Kenakata E-commerce Project</h1>
 
-  <h1>📍 Date and Location</h1>
-  <p><strong> 19 October, 2025</strong> on Discord</p>
- 
- <h3>🕘 Start Time: 9:00 PM</h3>
-  <h3>🕓 End Time: 9:45 PM</h3>
+- **Date & Time:** 🗓️ `19-10-2025, 9:00 PM - 9:45 PM`
+- **Platform:** 🟣 Discord
 
-  <h2>👥 In Attendance</h2>
-  <ul>
-    <li>Rishat Bin Sultan (RS)</li>
-    <li>Fariha Islam (FI)</li>
-    <li>Nawsin Hossain Barta (NHB)</li>
-  </ul>
+- **Note-taker:**  📝 Nawsin Hossain Barta (NHB)
 
- 
-  <h2>Note-Taker: Nawsin Hossain Barta (NHB)</h2>
+---
+
+<h2>✔️ Attendance</h2>
+
+- 👤Rishat Bin Sultan   (RS)
+- 👤 Fariha Islam (FI)
+- 👤 Nawsin Hossain Barta (NHB)
+
+
+
+
+  
 
   <h1>✅ Decisions</h1>
   <ul>
