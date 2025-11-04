@@ -4,7 +4,7 @@
   
 </head>
 <body>
-# <h1>📝 Meeting Minutes 1  — Kenakata E-commerce Project</h1>
+ <h1>📝 Meeting Minutes 1  — Kenakata E-commerce Project</h1>
 
 - **Date & Time:** 🗓️ `19-10-2025, 9:00 PM - 9:45 PM`
 - **Platform:** 🟣 Discord
@@ -15,9 +15,9 @@
 
 <h2>✔️ Attendance</h2>
 
-- 👤Rishat Bin Sultan   (RS)
-- 👤 Fariha Islam (FI)
-- 👤 Nawsin Hossain Barta (NHB)
+* 👤Rishat Bin Sultan   (RS)
+* 👤 Fariha Islam (FI)
+* 👤 Nawsin Hossain Barta (NHB)
 
 
 
@@ -52,7 +52,7 @@
   <!-- Pictures -->
 <h2>📸 Meeting Minutes Snapshots</h2>
  
-  <<img src= "https://github.com/FarihaIslam321/Kenakata_E-commerce_Website/blob/main/information/Image/Meeting_minutes_01.png" 
+  <img src= "https://github.com/FarihaIslam321/Kenakata_E-commerce_Website/blob/main/information/Image/Meeting_minutes_01.png" 
      alt="Meeting Minutes 01 PNG Preview" 
      width="900" 
      style="border-radius:10px; margin-top:10px;" />
