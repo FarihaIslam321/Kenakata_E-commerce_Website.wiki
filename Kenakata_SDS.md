@@ -25,3 +25,9 @@ and consistency.
   <li><strong>Class Diagram (Implementation Level):</strong> Shows the system's classes, relationships, data flows, and business logic.</li>
   <li><strong>UI Features Diagram:</strong> Wireframes and visual layouts for all major user-facing features.</li>
 </ul>
+
+<hr>
+
+<h3>🔗 Detailed SDS Document</h3>
+<p>For the complete Software Design Specification (SDS) file, visit the link below:</p>
+<p><a href="https://github.com/FarihaIslam321/Kenakata_E-commerce_Website/blob/main/information/SDS_Kenakata.pdf" target="_blank"><strong>📄 View Full SDS Document on GitHub</strong></a></p>
