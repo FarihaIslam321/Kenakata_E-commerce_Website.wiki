@@ -2,7 +2,6 @@
 
 <h1>🛍️ <b>Welcome to <span style="color:#0969da;">Kenakata</span> — where everyday shopping feels effortless!!</b></h1>
 
-<img src="https://github.com/FarihaIslam321/Kenakata_E-commerce_Website/blob/main/information/Image/Kenakata.png" alt="Kenakata" width="400" style="border-radius:10px; margin-top:10px;"/>
 
 <p style="max-width:700px; margin:auto; font-size:16px; color:#555;">
 <b>Kenakata</b> is your one-stop online shopping destination designed to make life easier.  
